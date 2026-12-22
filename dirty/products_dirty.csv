@@ -1,0 +1,17 @@
+﻿product_id,product_code,product_name,category,description,unit,unit_price,production_cost,vat_rate,lead_time_days,created_at,is_active
+1,DISP-001,Display kartonowy,POS,,unknown,125.00,75.00,23.00,,2026-11-17 12:16:17.925949,t
+3,,COUNTER DISPLAY,Displays,"tekst
+nowa linia", pcs ,"12,50 zł",-5,23.00,,2026-11-24 13:31:11.558717,t
+4,DISP-003,Floor Display,Displays,,pcs,450.00,280.00,23%,,2026-11-24 13:31:11.558717,t
+-1,DISP-004,Premium Display,Displays,,PCS,0,520.00,23.00,9999,2026-11-24 13:31:11.558717,t
+6,PACK-001,Small Box,Packaging,,pcs,25.00,12.00,23.00,,24.11.2026,t
+7,PACK-002,,,,pcs,99999999,"12,50",230,-5,2026-11-24 13:31:11.558717,t
+8,PACK-003, Premium Box ,Packaging,,pcs,N/A,55.00,23.00,abc,2026-11-24 13:31:11.558717,t
+9,DISP-003,Flyer A5,Printing,,pcs,2.00,999999,23.00,,2026-11-24 13:31:11.558717,t
+,PRNT-002,Poster A2,Printing,,pcs,35.00,15.00,23.00,,2026-11-24 13:31:11.558717,t
+11,prnt-003,Catalogue, Printing ,,pcs,60.00,35.00,23.00,,2026-11-24 13:31:11.558717,t
+12,SIGN-001,PVC Sign	,signage,N/A,pcs,-10,,-23,,invalid date,unknown
+abc,SIGN-002,Aluminium Sign,Signage,Karton;druk,pcs,350.00,210.00,23.00,,2026-11-24 13:31:11.558717,yes
+14,SIGN-003,LED Sign,Unknown,,szt.,1200.00,750.00,23.00,,2026-11-24 13:31:11.558717,t
+12,SIGN-001,PVC Sign	,signage,N/A,pcs,-10,,-23,,invalid date,unknown
+4,CONFLICT,Floor Display,Displays,,pcs,450.00,280.00,23%,,2026-11-24 13:31:11.558717,t

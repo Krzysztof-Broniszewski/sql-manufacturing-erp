@@ -1,0 +1,219 @@
+﻿customer_id,company_name,tax_id,contact_name,email,phone,city,region,country,customer_type,discount_percent,credit_limit,registration_date,is_active
+1,ABC Manufacturing Sp. z o.o.,1234567890,,,,Kraków,Małopolskie,Poland,,5.00,,2026-11-16,t
+2,ABC Retail Sp. z o.o.,,,,,Kraków,,Poland,Business,0.00,-100,2026-11-17,t
+3,99999,,,,,,,Poland,,0.00,,2026-11-25,t
+4,99999,,,,,,,Poland,,0.00,,2026-11-25,t
+5,Jędruch i syn s.c.,3298092766,pani Kamila Brach,patryk62@example.com,+48 720 898 537,Wołomin,Lubuskie,Poland,B2B,3.00,47000.00,2021-06-24,f
+6,Stowarzyszenie Litwinowicz i syn s.c.,7196079126,Inga Mytych,kpaprotny@example.org,731 558 128,Cieszyn,Lubelskie,Poland,B2C,2.00,24000.00,2018-08-25,f
+7,Podgórna-Jarczyk i syn s.c.	,9417264545,Ewa Pinda,piotrpara@example.net,32 221 58 30,Malbork,Warmińsko - mazurskie,Poland,B2B,5.00,6000.00,2020-03-14,t
+8,Fundacja Karwala Sp.j.,3899764058,Melania Ścieszka,blazej86@example.org,+48 786 972 391, kraków ,Lubelskie,Poland,B2C,6.00,41000.00,2017-09-19,t
+9,Stowarzyszenie Jas-Drej Sp. z o.o.,3777464881,Kacper Grunt,roksanakarpiel@example.org,,Chorzów,Łódzkie,Poland,B2B,7.00,44000.00,2026-02-03,f
+10,Fundacja Kolarczyk,1591337742,Karol Fyda,lidiagnyp@example.org,669 049 923,Suwałki,LUBELSKIE,Poland,B2B,3.00,60000.00,2020-08-03,f
+11,Grupa Leżoń S.A.,2017731790,Dagmara Waleczek,gustaw30@example.org,22 050 81 34,Inowrocław,Zachodniopomorskie,Poland,B2C,1.00,47000.00,2020-06-01,t
+12,FPUH Musiolik-Czosnyka Sp.j.,4692366333,Julian Lenarcik,wojciech02@example.org,+48 22 783 20 94,Chojnice,Pomorskie,Poland,B2C,11.00,25000.00,2018-12-08,t
+13,Spółdzielnia Jaszczyszyn-Grodek S.A.,3510187157,Gaja Lepianka,aleksanderdejneka@example.net,+48 500 226 361,Oświęcim,Śląskie,Poland,B2B,2.00,28000.00,2025-10-22,t
+14,FPUH Mikołajewicz i syn s.c.,5861267138,Dorota Madziar,scebulak@example.com,+48 600 855 883,Świebodzice,Świętokrzyskie,Poland,B2B,15.00,50000.00,2018-08-03,t
+15,Gabinety Powązka,2688143229,Karina Dziewa,olga47@example.com,577 557 508,Bolesławiec,Łódzkie,Poland,B2C,7.00,42000.00,2020-03-07,f
+16,PPUH Kukieła,2136076392,Ernest Andrukiewicz,dgroth@example.net,+48 725 512 779,Kluczbork,Pomorskie,Poland,B2C,14.00,10000.00,2023-07-17,f
+17,Dubis Sp.j.,4675990922,pani Kalina Solis,kornel77@example.net,+48 886 052 243,Konin,Wielkopolskie,Poland,B2B,15.00,52000.00,2017-11-08,f
+18,PPUH Tatarek-Wiaderek i syn s.c.,2071565153,Przemysław Mycek,jzyrek@example.com,609 276 443,Sopot,Lubelskie,Poland,B2B,12.00,95000.00,2022-04-06,f
+19,Pruchnik Sp. z o.o.,1039855783,pani Sylwia Sporek,jaraczwitold@example.org,725 967 067,Polkowice,Warmińsko - mazurskie,Poland,B2C,14.00,15000.00,2022-07-25,f
+20,Rząca Sp.k.,2874014484,pan Witold Maćczak,przemyslaw11@example.net,+48 727 298 412,Łódź,Dolnośląskie,Poland,B2C,10.00,9000.00,2017-05-05,t
+21,Matla-Erdmann Sp. z o.o. Sp.k.,8454216267,Dawid Toborek,sylwiawardzala@example.org,+48 503 787 021,Bolesławiec,Podkarpackie,Poland,B2B,8.00,7000.00,2018-06-30,f
+22,Spółdzielnia Pasich,5984762579,Alan Tusk,igoss@example.net,887 479 368,Świętochłowice,Świętokrzyskie,Poland,B2B,12.00,12000.00,2024-11-16,t
+23,PPUH Mortka,7733715721,Mikołaj Włodarz,N/A,792 817 546,Iława,Wielkopolskie,Poland,B2C,6.00,8000.00,2025-12-15,f
+24,Spółdzielnia Misiaszek s.c.,1856521833, pani Anita Kusztal ,duczmaljeremi@example.com,507 027 073,Świebodzice,Śląskie,Poland,B2C,14.00,95000.00,2019-02-03,f
+25,Zaguła S.A.,8961491291,Błażej Pikor,vlachacz@example.org,+48 888 130 924,KRAKÓW,Łódzkie,Poland,B2C,10.00,76000.00,2025-07-27,f
+26,Godzisz-Kołpak Sp.j.,4566604541,,jmakar@example.net,501 244 211,Luboń,Lubuskie,Poland,B2B,12.00,11000.00,2020-05-14,f
+27,Fundacja Kurbiel-Pindral Sp. z o.o.,,Olaf Milej,angelika97@example.com,726 986 057,Jarosław,Warmińsko - mazurskie,Poland,B2C,4.00,59000.00,2021-12-26,unknown
+28,PPUH Maligłówka,9369324834,Lidia Politowicz,doroszkiewiczmarcelina@example.net,+48 507 007 867,Bolesławiec,Wielkopolskie,Poland,B2C,10.00,7000.00,2020-06-13,f
+29,PRZEKOP-SMAGACZ SP. Z O.O.,8647855887,pani Eliza Porzucek,patrykbulczak@example.net,+48 694 016 663,Inowrocław,Zachodniopomorskie,Poland,B2B,8.00,82000.00,2026-01-15,f
+30,PPUH Noszczyk-Wabik S.A.,5393834927,Melania Słowiak,peszkoigor@example.com,601 834 133,Grudziądz,Podlaskie,Poland,B2B,8.00,89000.00,2023-01-06,f
+31,Bytner-Karczmarz Sp. z o.o.,9879108816,Ryszard Buś,karinasiedlaczek@example.org,+48 724 768 712,Biłgoraj,Małopolskie,Poland,B2B,12.00,82000.00,2025-08-15,t
+32,Spółdzielnia Dyjas Sp.j.,3514897795,Ada Superson,kamil44@example.com,+48 725 459 712,Nowy Targ,Warmińsko - mazurskie,Poland,B2C,8.00,77000.00,2024-02-20,f
+33,Sorbian Sp.k.,9535854297,Sandra Plak,forszulik@example.org,+48 790 450 611,Chrzanów,Lubuskie,Poland,B2B,3.00,45000.00,2018-01-13,t
+34,Gabinety Waluk,5034250586,Ida Pryk,olgakolanko@example.com,+48 690 620 847,Mława,Śląskie,Poland,B2C,9.00,12000.00,2023-12-05,t
+35,Jędral S.A.,3548830031,pan Aleks Świątkiewicz,bartek00@example.com,+48 532 685 776,Ruda Śląska,Podlaskie,Poland,B2C,12.00,48000.00,2026-11-06,t
+36,Komisarczyk-Klimko Sp.k.,ABC123,Dawid Gadzała,zawodnikarkadiusz@example.net,731 823 307,Lębork,Wielkopolskie,Poland,B2C,10.00,56000.00,2021-05-20,t
+37,Gabinety Wyłupek,3028161374,Daniel Kłósek,dorota48@example.com,+48 727 765 512,Wołomin,Lubuskie,Poland,B2B,12.00,24000.00,2017-05-05,t
+38,Gabinety Prygiel,2860622245,Adrian Pęksa,wawrzyczekelzbieta@example.org,+48 601 017 801,Chojnice,Śląskie,Poland,B2C,6.00,96000.00,2026-06-04,f
+39,Stowarzyszenie Matulewicz Sp.j.,4523647638,pan Juliusz Szczepaniuk,rnagel@example.net,+48 22 855 45 02,Kielce,Kujawsko - pomorskie,Poland,B2B,1.00,68000.00,2024-04-23,f
+40,Ćwirko i syn s.c.,4121096917,Łukasz Ziegert,qkozar@example.org,+48 789 293 040,Jarocin,Wielkopolskie,Poland,B2C,7.00,42000.00,2025-05-26,TRUE
+41,Stowarzyszenie Adrian,4180698486,Filip Mytych,ukubrak@example.com,690 287 075,Kalisz,Pomorskie,Poland,B2B,0.00,48000.00,2024-11-08,f
+42,PPUH Gadzina-Kulczak Sp. z o.o. Sp.k.,5690145692,Norbert Janic,marcelinapacura@example.net,531 064 205,Kędzierzyn-Koźle,Opolskie,Poland,B2B,11.00,N/A,2016-12-26,f
+43,Wikło i syn s.c.,8658610215,Witold Zwara,zubowiczolga@example.org,+48 601 193 870,Bielsk Podlaski,Kujawsko - pomorskie,Poland,B2B,13.00,87000.00,2019-11-27,t
+44,Materka Sp.k.,3814780264,Adrian Bździuch,ziemkiewiczmaciej@example.com,+48 505 947 924,Świnoujście,Śląskie,Poland,B2C,13.00,82000.00,2019-10-30,t
+45,Gabinety Knieć i syn s.c.,3883191571,Marcelina Rudowicz,aandrearczyk@example.com,+48 501 584 495,Kłodzko,Zachodniopomorskie,Poland,B2B,5.00,69000.00,2019-11-29,t
+46,PPUH Fojt,1159477065,Maks Kremer,kazimierzfutyma@example.net,+48 668 906 459,Środa Wielkopolska,Świętokrzyskie,Poland,B2B,6.00,19000.00,2021-11-16,t
+47,Spółdzielnia Drywa Sp.k.,3786536663,pan Emil Łabno,karina62@example.net,+48 793 433 624,Starachowice,Zachodniopomorskie,Poland,B2C,0.00,95000.00,2026-09-03,f
+48,Gabinety Rezmer-Loba i syn s.c.,4693379154,Aniela Galos,akrepa@example.net,+48 22 314 23 73,Bielsk Podlaski,Lubelskie,Poland,B2C,7.00,77000.00,2019-11-12,f
+49,Ekert s.c.,1110939753,Andrzej Stosik,koszinga@example.com,+48 22 320 39 83,Skierniewice,Podlaskie,Poland,B2B,2.00,44000.00,2023-12-17,f
+50,Fundacja Chwedoruk s.c.,2555679497,Miłosz Grzesiek,mieszko13@example.org,781 645 816,Sosnowiec,Podkarpackie,Poland,B2C,5.00,88000.00,2016-12-27,t
+51,Trzop-Zagozda Sp.j.,6697914705,Filip Pedrycz,podsiadlamarianna@example.net,724 974 494,Szczytno,Małopolskie,Polska,B2B,1.00,33000.00,2026-05-13,f
+52,Gietka-Makosz Sp.j.,7381019298,pani Nicole Orpel,elizasiarkiewicz@example.org,530 402 375,Zduńska Wola,Lubuskie,Poland,B2C,11.00,20000.00,2021-11-01,t
+53,Stowarzyszenie Bachanek Sp.j.,8853611054,Iwo Łachut,malyszekadam@example.org,22 338 49 68,Świnoujście,Lubelskie,Poland,B2B,5.00,56000.00,2023-06-16,t
+54,Białka Sp. z o.o. Sp.k.,2586169828,pan Albert Brodowicz,patryk70@example.com,+48 727 830 926,Pruszków,Małopolskie,Poland,B2C,2.00,65000.00,2020-12-06,t
+55,Grupa Ryszkiewicz,2398390391,pan Kornel Faryna,dfijalek@example.net,22 961 87 62,Piła,Warmińsko - mazurskie,Poland,B2C,11.00,24000.00,2019-05-16,f
+56,Karsznia-Spychaj Sp.k.,3548886669,Szymon Sugier,mazepasebastian@example.net,+48 660 493 609,Tarnobrzeg,Świętokrzyskie,Poland,B2C,10.00,70000.00,2021-05-01,t
+57,Derek Sp. z o.o. Sp.k.,1834199962,Roksana Pikula,pbetlej@example.com,+48 694 283 058,Iława,Zachodniopomorskie,Poland,B2C,-5,13000.00,2017-10-20,False
+58,Kuzior-Stępak Sp.j.,123,Róża Grześków,smiksza@example.net,+48 784 812 862,Krakuw,Kujawsko - pomorskie,Poland,B2C,9.00,78000.00,2024-05-28,t
+59,Wojtyś Sp.j.,6098021154,Olga Kaźmierczyk,przemyslaw99@example.net,+48 22 100 18 78,Reda,Warmińsko - mazurskie,Poland,B2B,15.00,15000.00,2017-12-21,t
+60,PPUH Pleban,1441302392,Tymon Nytko,kmarchlewicz@example.net,+48 514 586 904,Lublin,Dolnośląskie,Poland,B2C,13.00,30000.00,2022-08-24,t
+61,Fundacja Pitala,4899759997,Monika Oleksik,ignacyhewelt@example.com,732 937 326,Wyszków,Zachodniopomorskie,Poland,B2B,13.00,24000.00,2019-04-10,t
+62,Grupa Kaczan,2515179713,Kacper Czochara,arkadiuszhyjek@example.net,784 405 551,Łowicz,Wielkopolskie,Poland,B2C,2.00,80000.00,2019-07-05,f
+63,Witaszek-Kurz Sp. z o.o.,8384090647,pan Tadeusz Wacławiak,fryderyk76@example.net,516 932 342,Krakow,Podlaskie,Poland,B2B,3.00,71000.00,2017-10-05,t
+64,Głowienka-Mętel Sp. z o.o. Sp.k.,1630731651,pan Daniel Nytko,ciarkaolaf@example.net,+48 661 272 768,Myszków,Śląskie,Poland,B2C,14.00,43000.00,2017-03-26,t
+65,N/A,2092998791,Justyna Dębosz,tuskangelika@example.org,+48 22 645 57 87,Kętrzyn,Dolnośląskie,Poland,B2C,11.00,69000.00,2024-09-24,t
+66,Spółdzielnia Husak-Jantos i syn s.c.,7522556668,Anastazja Noras,jozefzimolag@example.net,+48 693 331 920,Lublin,Lubuskie,Poland,B2C,6.00,40000.00,2023-05-10,t
+67,Spółdzielnia Kuziora Sp.k.,2460738731,Nela Szpyt,piotrkargol@example.net,885 374 356,Bielsko-Biała,Pomorskie,Poland,B2B,12.00,77000.00,2018-05-15,t
+abc,Rychert Sp.k.,2539204144,Albert Plich,aleksciochon@example.org,+48 731 865 657,Tarnobrzeg,Wielkopolskie,Poland,B2C,10.00,25000.00,2017-01-31,f
+69,Grupa Krauz Sp.j.,7788212524,Maciej Tymczyszyn,mdydo@example.net,+48 730 112 108,Łaziska Górne,Podlaskie,Poland,B2B,1.00,30000.00,2018-03-05,f
+70,Stowarzyszenie Szumny,6666554967,pani Angelika Pyszczek,mzagozda@example.net,32 070 26 67,Ostrołęka,Wielkopolskie,Poland,B2C,11.00,50000.00,2018-11-02,f
+71,Spółdzielnia Wolff Sp.j.,3029030906,Kamil Stempin,inga61@example.com,509 918 628,Kołobrzeg,Kujawsko - pomorskie,Poland,B2C,5.00,76000.00,2018-01-17,f
+72,Śliż-Pasiut i syn s.c.,1849784069,pan Nataniel Paściak,ssuszko@example.net,692 347 798,Zielona Góra,Opolskie,Poland,B2B,10.00,76000.00,2099-01-01,t
+73,99999,3468208631,Przemysław Szłapka,ignacy17@example.com,530 246 791,Nysa,Mazowieckie,Poland,B2C,abc,27000.00,2017-08-01,f
+74,Fulara Sp. z o.o. Sp.k.,9955164731,Emil Sondej,nzimon@example.org,730 534 118,Chorzów,Kujawsko - pomorskie,Poland,B2C,3.00,26000.00,2022-02-02,f
+75,Stowarzyszenie Michnowicz,2081675417,Natan Pawliczek,maurycypetryk@example.net,533 586 803,Jarosław,Opolskie,Poland,B2B,14.00,29000.00,2018-02-16,f
+76,Wittbrodt Sp.k.,1814488864,Maciej Panuś,krystianjarmula@example.net,+48 578 649 589,Giżycko,Pomorskie,Poland,B2B,3.00,13000.00,2020-12-13,f
+77,Straszak-Pacholak Sp.j.,4961538079,Iwo Pszczółka,fogielblanka@example.net,+48 22 070 78 49,Gdańsk,Podlaskie,Poland,B2C,15.00,23000.00,2023-07-06,t
+78,Teter-Koperek Sp. z o.o. Sp.k.,5789596833,Leon Michnik,chocholpatryk@example.com,+48 799 211 384,Piaseczno,Lubelskie,Poland,B2C,4.00,79000.00,2017-02-11,f
+79,Wawrzyk-Suszko Sp.j.,1077918089,pani Krystyna Zapora,qszram@example.org,+48 794 462 936,Łódź,Warmińsko - mazurskie,Poland,B2C,6.00,100000.00,2021-03-20,f
+80,Stowarzyszenie Schwarz-Buśko i syn s.c.,3434270516,pan Tymoteusz Jaroszuk,rpiatkiewicz@example.net,532 200 869,Kutno,Podkarpackie,Poland,B2B,6.00,27000.00,2020-03-21,f
+81,Petryk-Giel Sp.k.,6173372508,Konrad Przeklasa,dsygut@example.org,724 468 450,Łuków,Zachodniopomorskie,Poland,B2B,10.00,73000.00,2018-09-09,f
+82,Fundacja Rozynek-Łągiewka Sp.k.,1612055381,Tola Cukier,gillnatasza@example.com,+48 697 474 834,Jawor,Małopolskie,Poland,B2C,14.00,73000.00,2025-01-09,t
+83,Stowarzyszenie Zadka,5432783112,Tomasz Skrobot,jan95@example.org,+48 510 446 665,Pabianice,Opolskie,Poland,B2C,2.00,27000.00,2019-07-04,t
+84,Gabinety Delekta Sp. z o.o.,5772577914,pani Nicole Marcol,zuziakjedrzej@example.org,+48 500 099 205,Jaworzno,Mazowieckie,Poland,B2B,15.00,82000.00,2018-11-26,t
+85,Fundacja Wawrzyk-Rubin Sp. z o.o. Sp.k.,3643853305,Ksawery Futyma,ahanzel@example.org,571 128 117,Opole,Dolnośląskie,Poland,B2B,7.00,39000.00,2018-10-28,t
+86,Fundacja Grosz,3799833297,Ernest Gabryel,mleoniak@example.org,+48 576 802 541,Świnoujście,Lubelskie,Poland,B2B,12.00,95000.00,2022-08-23,f
+87,Parafiniuk-Kaczmarkiewicz Sp.k.,9227867134,Kazimierz Gordon,lisakmarcin@example.com,609 995 469,Opole,Mazowieckie,Poland,B2C,0.00,24000.00,2022-09-15,t
+88,FPUH Machowicz Sp.k.,4480725773,pan Józef Gasek,bgrund@example.org,+48 730 920 029,Mysłowice,Podlaskie,Poland,B2B,15.00,41000.00,09/04/2018,t
+89,Nitek-Cymbała s.c.,4392822525,Jerzy Lepak,fryderyk63@example.net,603 783 944,Radomsko,Kujawsko - pomorskie,Poland,B2C,0.00,20000.00,2021-03-07,0
+90,Grupa Piekara-Obiała Sp.j.,4776777466,pan Mieszko Weremczuk,rraszkiewicz@example.org,+48 22 918 91 54,Szczecin,Pomorskie,Poland,B2C,4.00,70000.00,2026-07-29,t
+91,Spółdzielnia Jakoniuk s.c.,6332797374,Jan Ochał,dziedzinaanna-maria@example.net,+48 604 222 058,Bielsk Podlaski,Podkarpackie,Poland,B2B,0.00,33000.00,2019-12-16,f
+92,Kremer-Sobkiewicz Sp.j.,7584477451,pan Juliusz Maślach,barloglukasz@example.net,733 949 626,Kołobrzeg,Świętokrzyskie,Poland,B2B,7.00,32000.00,2017-04-07,f
+93,Dziugieł Sp. z o.o. Sp.k.,9261126489,Julita Włodarz,akusio@example.org,+48 733 297 895,Lubin,Zachodniopomorskie,Poland,B2B,10.00,82000.00,2023-11-02,f
+94,Grupa Barłóg Sp.j.,6839833900,Nataniel Walocha,eliza04@example.com,576 253 186,Pszczyna,Lubuskie,Poland,B2B,14.00,65000.00,2025-02-24,t
+95,Gabinety Ziegert-Grygo Sp. z o.o.,1366176263,Janina Żybura,mfolga@example.net,+48 734 009 750,Polkowice,Wielkopolskie,Poland,B2B,13.00,40000.00,2020-01-30,f
+96,FPUH Szczap,5850122169,pan Gustaw Pośnik,jan71@example.com,608 517 663,Radomsko,Łódzkie,Poland,B2C,12.00,62000.00,2026-05-08,f
+97,FPUH Hołubowicz,4742992878,Kajetan Posłuszna,nikodemuliasz@example.net,791 121 223,Puławy,Mazowieckie,Poland,B2C,6.00,95000.00,2017-06-12,f
+98,Gabinety Korab i syn s.c.,4262816928,Daniel Leszczak,marikakolonko@example.com,22 077 60 23,Łowicz,Świętokrzyskie,Poland,B2B,1.00,76000.00,2018-07-29,f
+99,Pitek-Andrzejuk Sp. z o.o.,2931403014,pani Aniela Sznura,rdlubak@example.net,+48 739 423 759,Gdańsk,Lubelskie,Poland,B2B,1.00,70000.00,2018-10-21,f
+100,Wichłacz-Wąsala Sp.k.,8221532981,Melania Skubała,doroszkiewiczfabian@example.net,695 124 803,Kościerzyna,Mazowieckie,Poland,B2C,2.00,22000.00,2020-01-10,t
+101,Stowarzyszenie Myszk-Linek Sp. z o.o. Sp.k.,4778437295,Stefan Pielka,rozaliadyda@example.net,+48 791 345 501,Ostrołęka,Warmińsko - mazurskie,Poland,B2C,4.00,5000.00,2024-02-10,t
+102,Burkiewicz Sp.k.,4467707806,pan Filip Chojna,kalina25@example.com,+48 609 132 499,Konin,Lubuskie,Poland,B2B,12.00,50000.00,2018-06-04,f
+103,Samulak Sp. z o.o.,9712863558,"Janina Raczkiewicz
+",karol71@example.net,537 759 834,Oława,Lubelskie,Poland,B2C,5.00,72000.00,2017-03-09,f
+104,Kapałka-Ornat i syn s.c.,9988690896,pan Bartek Oleśkiewicz,kaja24@example.org,+48 791 809 924,Czechowice-Dziedzice,Lubuskie,Poland,B2B,0.00,65000.00,2021-09-15,f
+105,Stowarzyszenie Dobrosz-Witan Sp. z o.o. Sp.k.,3022126224,Kalina Lejk,lidiamalycha@example.org,889 185 936,Szczecinek,Lubelskie,Poland,B2C,2.00,69000.00,2020-04-05,t
+106,Grupa Nalazek,3975403667,Franciszek Pacholczak,sebastian15@example.net,+48 726 263 200,Jarocin,Mazowieckie,Poland,B2B,12.00,66000.00,2018-05-11,t
+107,Spółdzielnia Łupina s.c.,2017283191,Oliwier Kondej,ewelinalegowik@example.org,+48 692 767 750,Nowa Ruda,Mazowieckie,Poland,B2C,7.00,80000.00,2024-05-11,f
+108,FPUH Mudlaff,8823914175,Jerzy Baś,tymoteuszszmagaj@example.org,+48 720 922 587,Augustów,Zachodniopomorskie,Poland,unknown,10.00,30000.00,2018-03-02,f
+109,Fundacja Nitek,9612088976,Dorota Krata,dparkitna@example.net,123,Jarocin,Pomorskie,Poland,B2C,9.00,36000.00,01.02.2024,t
+110,Fundacja Juroszek-Moskalik Sp.k.,3337272858,Marcel Kopij,hnojman@example.org,32 396 96 12,Zgorzelec,Lubuskie,Poland,B2B,11.00,65000.00,2021-01-07,f
+111,Gabinety Przewłoka-Trzop s.c.,6444766410,pani Tola Owsiak,leon70@example.com,+48 511 309 818,Pszczyna,Świętokrzyskie,Poland,B2B,15.00,79000.00,2024-09-29,f
+112,Filiks Sp.k.,5534266567,pani Anastazja Pych,kajetan35@example.com,881 684 159,Nowy Targ,Zachodniopomorskie,Poland,B2B,2.00,25000.00,2017-02-17,t
+113,Gabinety Borejko-Bartoś Sp.j.,2070140664,Rafał Makosz,jhein@example.com,693 869 746,Ząbki,Lubelskie,Poland,B2B,11.00,94000.00,2025-02-05,f
+114,Grupa Skubis,8426711552,Kacper Rusnak,gorolbartek@example.org,+48 693 281 691,Nowy Sącz,Lubuskie,Poland,B2B,10.00,83000.00,2019-10-02,f
+115,Dorna-Fogiel s.c.,2637495935,Tadeusz Saj,joniakmaksymilian@example.net,+48 664 491 832,Jaworzno,Lubelskie,Poland,B2C,7.00,67000.00,2018-02-26,t
+116,Sajda Sp. z o.o. Sp.k.,8643623571,Paweł Kuryłowicz,cezarymarach@example.org,538 210 148,Starachowice,Śląskie,Poland,B2B,150,27000.00,2020-07-27,f
+117,Szoka-Melaniuk s.c.,7355730262,Marika Sip,sandrajaniga@example.org,793 185 374,Lubliniec,Kujawsko - pomorskie,Poland,B2C,1.00,20000.00,2018-04-26,f
+118,Grupa Kuzia-Rezmer Sp. z o.o. Sp.k.,6386822527,pan Antoni Sankiewicz,kornel84@example.org,+48 660 812 186,Zielona Góra,Świętokrzyskie,Poland,B2C,0.00,73000.00,2020-02-07,t
+119,Ziemann-Goj s.c.,2563437863,Rozalia Krzywoń,mthiel@example.net,+48 780 410 706,Piotrków Trybunalski,Śląskie,Poland,B2C,10.00,43000.00,2019-02-01,t
+120,Banachowicz-Mroczko s.c.,2821016902,Nataniel Armata,krystianradziewicz@example.net,+48 697 587 286,Wałbrzych,Pomorskie,Poland,B2C,6.00,65000.00,2017-12-01,f
+121,Grupa Miękina,2736412740,Iwo Rembisz,jacek37@example.net,22 310 92 64,Olsztyn,Świętokrzyskie,Poland,B2B,4.00,63000.00,2018-03-11,f
+122,FPUH Chylak Sp. z o.o.,3584899575,Karol Giers,qpacholczak@example.net,+48 32 032 01 02,Bełchatów,Kujawsko - pomorskie,Poland,B2B,10.00,28000.00,2021-05-26,f
+123,Misior i syn s.c.,1097285658,pani Malwina Maculewicz,czdonek@example.net,782 749 260,Swarzędz,Zachodniopomorskie,Poland,B2B,9.00,70000.00,2021-08-18,t
+124,PPUH Micał-Osman Sp.k.,1858894521,Ernest Tomys,csajnog@example.net,+48 785 419 381,Iława,Warmińsko - mazurskie,Poland,B2C,8.00,6000.00,2017-10-19,f
+125,Bogaczyk-Rajch s.c.,9854001217,Jan Bzymek,misiuksebastian@example.com,+48 578 306 890,Kościan,Podlaskie,Poland,B2B,10.00,82000.00,2017-01-15,t
+126,Fundacja Forysiak,5679882503,Julian Piechna,jacekelias@example.net,+48 786 253 473,Kętrzyn,Świętokrzyskie,Poland,B2C,2.00,36000.00,2018-12-03,f
+127,PPUH Kalisiak-Wyderka Sp. z o.o. Sp.k.,7585798602,Sara Maćczak,hyzyjustyna@example.org,508 804 951,Mińsk Mazowiecki,Mazowieckie,Poland,B2C,10.00,66000.00,2020-02-01,t
+128,Kloch S.A.,2626100382,pani Agnieszka Ernst,krzywonoskornel@example.com,+48 669 389 295,Radomsko,Warmińsko - mazurskie,Poland,B2C,10.00,45000.00,2023-05-04,t
+129,Kreczmer-Pszczółka S.A.,2711284435,pani Tola Żbik,sebastianlepianka@example.net,+48 887 257 641,Chorzów,Zachodniopomorskie,Poland,B2B,11.00,14000.00,2017-04-19,t
+130,Furga S.A.,7351486055,Alex Ślimak,alex68@example.net,+48 510 403 750,Dębica,Małopolskie,Poland,B2C,9.00,90000.00,2026-11-11,f
+131,Nieszporek Sp. z o.o.,6973644434,pan Ksawery Bubak,guscioraadrianna@example.net,+48 660 510 991,Ostrołęka,Podlaskie,Poland,B2C,5.00,37000.00,2019-12-25,t
+132,Spółdzielnia Wochnik,8841224297,Urszula Zarzeczna,loskakonstanty@example.com,660 734 883,Łaziska Górne,Warmińsko - mazurskie,Poland,B2C,2.00,11000.00,2025-10-27,t
+133,Kowara Sp.k.,8591457007,Dariusz Wichłacz,dawid90@example.org,+48 572 758 210,Tczew,Świętokrzyskie,Poland,B2C,9.00,80000.00,2023-07-20,t
+134,PPUH Jambor,5642464755,Julita Maślach,filipoleksa@example.org,882 840 349,Katowice,Łódzkie,Poland,B2B,2.00,83000.00,2020-12-24,f
+135,Radzio Sp. z o.o.,6959719880,Dorota Kwapisiewicz,vpyszczek@example.com,+48 517 778 220,Tarnobrzeg,Opolskie,Poland,B2B,2.00,92000.00,2020-02-18,t
+136,PPUH Ryfa,7246510165,pan Tadeusz Pronobis,yopyrchal@example.net,+48 505 421 611,Mikołów ,Opolskie,Poland,B2B,12.00,74000.00,2020-03-18,f
+137,Grupa Ziarnik-Dąbroś Sp. z o.o.,8635366444,Anastazja Steciuk,achabior@example.org,+48 512 641 268,Kielce,Mazowieckie,Poland,B2C,4.00,65000.00,2016-12-23,f
+138,Gabinety Bosek i syn s.c.,8548467030,Kornelia Kajak,lidia03@example.com,699 047 230,Częstochowa,Opolskie,Poland,B2C,10.00,81000.00,2023-03-25,t
+139,Spółdzielnia Łuczyk,8899783756,Kazimierz Kurpanik,qdrewniok@example.org,+48 536 863 772,Kraków,Mazowieckie,Poland,B2B,6.00,99000.00,2017-07-12,f
+140,FPUH Borysewicz,7523386607,pani Malwina Berek, konstantytrabka@example.net ,+48 884 141 448,Grodzisk Mazowiecki,Lubuskie,Poland, B2C ,10.00,60000.00,2023-10-31,t
+141,Maćczak-Dziarmaga Sp. z o.o. Sp.k.,1777146714,Elżbieta Gula,lpielech@example.com,509 922 691,Otwock,Opolskie,Poland,B2C,4.00,51000.00,2019-01-18,t
+142,Stowarzyszenie Mak i syn s.c.,1775863191,Natan Grębowiec,ukrasa@example.com,663 329 046,Ostróda,Dolnośląskie,Poland,B2B,9.00,91000.00,2026-04-06,t
+143,Spółdzielnia Hanus,2838855820,Stefan Pacyga,dkrywult@example.org,+48 571 904 728,Dzierżoniów,Wielkopolskie,Poland,B2B,10.00,82000.00,2020-10-04,t
+144,Janc-Oleksak Sp.j.,5725295829,Ignacy Mich,smelabruno@example.org,+48 603 349 516,Skierniewice,Małopolskie,PL,B2C,2.00,19000.00,2023-07-07,f
+145,Gabinety Heba,3367674550,Konrad Feliksiak,kamila67@example.com,605 686 378,Włocławek,Dolnośląskie,Poland,B2C,6.00,100000.00,2021-05-01,t
+146,Nieroda-Matyjas i syn s.c.,1426329990,pani Julita Kozica,wiktor20@example.com,730 685 608,Dębica,Śląskie,Poland,B2C,4.00,43000.00,2026-01-22,f
+147,Kukuczka-Tomzik i syn s.c.,1325745244,pan Krystian Geisler,chwedorukaurelia@example.net,539 837 184,Łuków,Lubuskie,Poland,B2B,0.00,44000.00,2026-05-18,t
+148,Dorociak-Koczara s.c.,1695281771,Karol Peda,witoldhonkisz@example.net,505 461 039,Bełchatów,Dolnośląskie,Poland,B2B,4.00,19000.00,2022-08-23,f
+149,Kałwak Sp. z o.o. Sp.k.,1038162368,pani Eliza Siwczak,mikolaj33@example.com,884 990 876,Bełchatów,Podlaskie,Poland,B2B,13.00,40000.00,2026-02-19,t
+150,Grupa Grosz-Zontek Sp. z o.o.,1417879030,pani Julita Mielcarz,wojciech73@example.net,697 322 028,Ciechanów,Mazowieckie,Poland,B2C,10.00,19000.00,2018-07-08,t
+151,Spółdzielnia Wereda s.c.,9651931313,pan Ksawery Szczot,witold59@example.net,32 307 24 98,Nowa Ruda,Mazowieckie,Poland,B2B,10.00,93000.00,2018-01-18,t
+152,Wacław Sp. z o.o.,9647903629,pani Sara Jędraszek,janinarohde@example.com,abc,Ostrołęka,Kujawsko - pomorskie,Poland,B2C,2.00,28000.00,2019-12-13,t
+153,FPUH Kubek,4674405034,pan Artur Sałuda,kurczabartur@example.org,880 728 101,Świdnik,Podkarpackie,Poland,B2B,10%,78000.00,2024-05-21,t
+154,Kudra-Frania Sp.k.,3374823011,Rafał Podgórna,janiszekksawery@example.net,602 711 213,Września,Dolnośląskie,Poland,B2B,1.00,62000.00,2024-12-08,t
+,PPUH Dej S.A.,8557718017,Antoni Suchora,kastelikborys@example.net,+48 720 789 399,Wałcz,,Poland,B2C,5.00,38000.00,2025-09-25,f
+156,Fundacja Gamoń-Szczerbiak Sp.k.,6954874386,Jakub Doktor,nikodemlenarcik@example.net,512 057 659,Bielawa,Dolnośląskie,Poland,B2B,13.00,90000.00,2020-02-26,f
+157,Choina-Grzebyk Sp. z o.o.,9560654405,pani Róża Siemion,aszeja@example.net,786 063 221,Radomsko,Łódzkie,Poland,B2C,7.00,49000.00,2020-03-30,t
+158,Stowarzyszenie Ignatiuk,3481776111,Sara Szóstak,kolbuszkacper@example.net,+48 538 402 049,Puławy,Śląskie,Poland,B2B,5.00,22000.00,2020-04-22,t
+159,Łój-Ludwiniak i syn s.c.,9531327141,Dominik Rode,draszkiewicz@example.com,+48 881 564 749,Nowa Ruda,Świętokrzyskie,Poland,B2B,10.00,14000.00,2023-09-18,t
+160,Stowarzyszenie Kutek,1986396088,Daniel Domurad,bodzakewelina@example.net,792 464 220,Białystok,Lubuskie,Poland,B2C,4.00,29000.00,2026-04-15,t
+161,Grupa Szyc i syn s.c.,5098248242,Alex Halik,maciej74@example.com,+48 602 505 158,Oświęcim,Małopolskie,Poland,B2C,4.00,64000.00,2022-05-19,t
+162,FPUH Jędryczka,1827647750,pan Borys Łapaj,facapolonia@example.net,+48 579 444 317,Otwock,Zachodniopomorskie,Poland,B2C,10.00,49000.00,2026-05-26,f
+163,Apanowicz Sp. z o.o. Sp.k.,9872589273,Julita Kandzia,nikodemkaluga@example.com,+48 786 674 009,Rumia,Opolskie,Poland,B2B,11.00,60000.00,2023-01-05,t
+164,  Czermak-Chlebda Sp. z o.o. Sp.k.  ,7913395293,pani Aurelia Dziedzina,krystyna06@example.org,504 455 842,Katowice,Pomorskie,Poland,B2C,5.00,19000.00,2020-10-30,f
+165,Ostafin-Feluś i syn s.c.,8456343142,Kamil Giel,justynajasionek@example.com,886 000 178,Wałcz,Opolskie,Poland,B2B,12.00,7000.00,2018-12-26,f
+166,PPUH Szyguła s.c.,3535142760,Sara Jakimiak,blemke@example.org,+48 515 157 484,Kalisz,Świętokrzyskie,Poland,B2B,11.00,99000.00,2025-05-13,f
+167,Janoszka-Macias Sp. z o.o.,2134453502,Bartek Brzeźniak,kamil42@example.org,32 779 88 96,Grodzisk Mazowiecki,Mazowieckie,Poland,b2b,4.00,60000.00,2022-08-11,f
+168,Łapaj i syn s.c.,2446125280,pani Monika Hampel,ibiesek@example.org,666 216 158,Piekary Śląskie,Podlaskie,Poland,B2B,13.00,63000.00,2023-12-30,f
+169,Stowarzyszenie Flisiak-Gebauer Sp.k.,1440993572,pan Leon Wojaczek,aleksanderornat@example.net,+48 602 565 018,Jasło,Podlaskie,Poland,B2B,10.00,81000.00,2020-11-12,t
+170,Stowarzyszenie Grund i syn s.c.,6533568634,Justyna Myszk,wojniakpatryk@example.com,+48 22 543 46 93,Zgierz,Wielkopolskie,Poland,B2C,11.00,43000.00,2019-11-02,f
+171,FPUH Pyrz Sp. z o.o.,8583089776,Józef Symonowicz,trzcionkabruno@example.com,+48 788 961 240,Tarnowskie Góry,Dolnośląskie,Poland,B2B,9.00,81000.00,2020-08-22,t
+172,Grupa Zys Sp.j.,7776713114,Leonard Wocial,dominiksajewicz@example.net,32 317 96 40,Gdynia,Warmińsko - mazurskie,Poland,B2B,12.00,77000.00,2018-03-13,f
+173,Fundacja Nurkiewicz,3196884222,Norbert Baszak,aniela65@example.com,603 096 045,Żary,Świętokrzyskie,Poland,B2C,7.00,72000.00,2020-06-13,t
+174,Gabinety Borysiuk Sp.j.,6081819456,pan Alex Kozdroń,invalid-email,+48 734 765 195,Bielawa,Podlaskie,Poland,B2B,12.00,28000.00,2020-11-30,t
+175,PPUH Radziewicz-Syroka i syn s.c.,3541338918,Julita Potyrała,jerzy24@example.net,+48 722 960 765,Piekary Śląskie,Dolnośląskie,Poland,B2B,0.00,32000.00,2023-08-12,t
+176,Lesiewicz i syn s.c.,8151965969,Kazimierz Danilczuk,przybysandrzej@example.org,572 037 061,Białystok,Opolskie,Poland,B2C,10.00,28000.00,2018-04-08,t
+177,Grupa Zybura i syn s.c.,7581960649,Kacper Zbrożek,franciszek68@example.com,884 266 888,Bartoszyce,Łódzkie,Poland,B2B,2.00,74000.00,2019-08-12,f
+178,Grabas S.A.,5671203299,pan Kornel Zuziak,anna-mariapych@example.net,+48 735 653 559,Suwałki,Kujawsko - pomorskie,Poland,B2C,13.00,58000.00,2021-10-13,t
+179,Rej Sp. z o.o. Sp.k.,7412264255,Nataniel Woda,albert98@example.net,+48 698 763 765,Łódź,Podlaskie,Poland,B2C,10.00,93000.00,31.02.2026,t
+180,Grupa Wnuczek S.A.,6567008670,pan Adam Mysior,iwo32@example.net,880 829 179,Kołobrzeg,Dolnośląskie,Poland,B2C,1.00,82000.00,2018-02-02,t
+181,Stowarzyszenie Szyda,1661296015,Aniela Rajchel,xkocurek@example.net,603 541 554,Bochnia,Opolskie,Poland,Business,14.00,22000.00,2019-08-22,f
+182,Fundacja Szłapa-Pudełek i syn s.c.,1217038219,Monika Saczuk,aoleksak@example.net,+48 32 636 60 79,Jelenia Góra,Małopolskie,Poland,B2B,6.00,61000.00,2017-11-13,t
+183,Fundacja Herda-Gronkiewicz Sp. z o.o.,8678273525,Cyprian Błażejak,xkolak@example.org,+48 502 385 889,Grudziądz,Świętokrzyskie,Poland,B2C,2.00,76000.00,2022-01-18,t
+184,FPUH Reiter-Kozok S.A.,5664933163,pani Apolonia Fabiszak,krzysztof01@example.org,32 874 15 01,Jarocin,Lubuskie,Poland,B2B,2.00,10000.00,2018-08-31,t
+185,Gabinety Mik,7581066902,Kalina Szmajda,robertidzi@example.org,782 337 500,Turek,Warmińsko - mazurskie,Poland,B2B,14.00,45000.00,2023-08-16,t
+186,Grupa Domino Sp.j.,8748198103,pan Mateusz Kiełek,ndrej@example.net,506 929 033,Zduńska Wola,Wielkopolskie,poland,B2B,8.00,80000.00,2019-12-18,f
+187,Fundacja Dziuda,4692366333,pan Jeremi Styn,julitakleina@example.org,22 731 57 58,Kołobrzeg,Zachodniopomorskie,Poland,B2B,9.00,24000.00,2023-06-11,t
+188,Roj Sp.k.,3310851308,Iwo Karnas,marchlewiczsara@example.org,22 882 60 01,Świdnik,Lubuskie,Poland,B2C,7.00,27000.00,2024-07-15,f
+189,FPUH Majerczyk-Szałkiewicz Sp.j.,4917298007,pani Sylwia Rorat,yosipiuk@example.net,694 229 105,Bolesławiec,Pomorskie,Poland,B2C,1.00,5000.00,2025-02-24,f
+190,Spółdzielnia Lenarcik-Beker Sp.k.,4742406449,Kacper Chołody,gustaw95@example.com,+48 690 243 716,Nowy Targ,Lubelskie,Poland,B2B,0.00,43000.00,2019-08-20,t
+191,PPUH Moroń-Forysiak Sp.j.,0000000000,Dorota Zagrodnik,lempartelzbieta@example.org,578 837 319,Nowy Targ,Mazowieckie,Poland,B2C,15.00,15000.00,2023-02-22,t
+192,Cygal-Mućka S.A.,5473223746,pani Urszula Berek,sandra71@example.net,+48 784 027 692,Reda,Kujawsko - pomorskie,Poland,B2C,14.00,49000.00,2022-11-01,t
+193,,3913145571,Jerzy Cop,marika31@example.org,608 949 145,Lubartów,Lubelskie,Poland,B2C,9.00,50000.00,2026-10-30,f
+194,Stowarzyszenie Lipok-Niemczuk i syn s.c.,9437133332,pan Marek Zaborek,justyna32@example.com,+48 512 583 240,Reda,Świętokrzyskie,Poland,B2B,15.00,72000.00,2019-07-15,f
+195,Lizurej S.A.,2871143353,Róża Miszkiel,MARCELKONONOWICZ@EXAMPLE.NET,+48 732 514 875,Bochnia,Warmińsko - mazurskie,Poland,B2C,8.00,64000.00,2020-05-17,t
+196,Grupa Kajstura s.c.,5530672566,Rafał Gęgotek,mariannahinca@example.net,780 318 110,Częstochowa,Mazowieckie,Poland,B2C,1.00,999999999,2024-07-19,f
+197,Spółdzielnia Citko Sp. z o.o. Sp.k.,1840175742,Kornel Pochopień,borysdrej@example.org,+48 22 302 33 11,Jaworzno,Dolnośląskie,Poland,B2C,0.00,27000.00,2021-08-31,t
+198,FPUH Gieroń,8673832701,Sonia Neubauer,damianmazek@example.org,+48 729 421 097,Głogów,Pomorskie,Poland,B2B,14.00,29000.00,2022-10-07,yes
+199,Spółdzielnia Danieluk-Basak S.A.,8269041533,pani Rozalia Łuczyk,arturnoculak@example.org,+48 880 020 438,Wągrowiec,Śląskie,Poland,B2B,3.00,74000.00,2017-02-10,t
+200,Poreda Sp. z o.o. Sp.k.,5778510609,pan Fryderyk Sysło,tymoteusz01@example.org,+48 518 378 756,Głogów,Łódzkie,Poland,B2B,4.00,19000.00,2020-01-21,f
+201,Kreczmer-Samoraj Sp. z o.o.,3615648450,pan Ignacy Lalak,mariuszfiedoruk@example.com,+48 662 419 549,Bełchatów,Kujawsko - pomorskie,Poland,B2C,6.00,53000.00,2026-09-30,t
+202,Dejneka S.A.,5214476748,pan Tobiasz Fornalik,jozef88@example.net,731 362 360,Myszków,Łódzkie,Poland,B2B,1.00,49000.00,2020-03-24,t
+203,Szymocha-Spólnik S.A.,1478577027,Dagmara Kretek,proszko@example.org,530 921 665,Wałcz,Zachodniopomorskie,Poland,B2B,7.00,29000.00,2026-02-25,t
+204,Grotek-Sołtysek Sp. z o.o. Sp.k.,8256565949,Rafał Zyzik,antonipicheta@example.org,+48 736 032 665,Gorzów Wielkopolski,Zachodniopomorskie,Poland,B2C,0.00,71000.00,2026-04-25,f
+205,Ciuk-Dejneka Sp.k.,6439044393,Rozalia Nieścioruk,grzelczykliwia@example.net,723 586 254,Dzierżoniów,Lubuskie,Poland,B2B,8.00,98000.00,2024-04-01,f
+206,Stowarzyszenie Migoń s.c.,7110937390,Monika Bienia,anastazja58@example.com,+48 699 675 042,Żagań,Mazowieckie,Poland,B2B,2.00,52000.00,2021-09-06,t
+-1,Stowarzyszenie Imiołczyk-Piechura Sp.j.,8153798145,Marika Trzpil,anitaarendarczyk@example.org,22 859 31 34,Żywiec,Pomorskie,Poland,B2C,13.00,76000.00,2019-05-15,t
+208,FPUH Surmiak-Piórek S.A.,7271039288,Andrzej Engler,karol10@example.net,+48 737 173 120,Zawiercie,Świętokrzyskie,Poland,B2B,10.00,39000.00,2025-02-05,t
+209,FPUH Iciek,6820963901,pan Przemysław Kara,lidiapuch@example.net,+48 607 772 103,Płońsk,Lubelskie,Poland,B2B,10.00,"12 500,50 PLN",2024-05-03,t
+210,Stowarzyszenie Saczuk Sp. z o.o. Sp.k.,2121158014,Jeremi Długozima,omila@example.com,660 479 170,Kościerzyna,Warmińsko - mazurskie,Poland,B2C,5.00,86000.00,2017-07-01,f
+211,Grupa Buczko-Działak i syn s.c.,5237589249,pan Mieszko Cacko,marcelinadamian@example.net,+48 513 398 729,Wieluń,Wielkopolskie,Poland,B2C,4.00,85000.00,2021-05-06,f
+212,PPUH Stawinoga,4173134481,Kaja Bartkowicz,fabiszakmaksymilian@example.com,+48 572 536 524,Sosnowiec,Śląskie,Poland,B2B,"5,50",19000.00,2018-06-13,f
+213,Stowarzyszenie Pikula-Jaroszuk Sp. z o.o.,8546893018,pani Liwia Schwarz,angelikaolszowa@example.org,781 432 825,Olsztyn,Zachodniopomorskie,Poland,B2B,5.00,61000.00,2025-07-06,f
+214,Gabinety Jop-Jachna S.A.,6151467302,Piotr Kwinta,dychajuliusz@example.com,607 869 643,Cieszyn,Dolnośląskie,Poland,B2C,2.00,31000.00,2026-09-23,f
+215,FPUH Bereś,2424855686,Nicole Łudzik,xblazejczak@example.net,+48 660 637 652,Siemianowice Śląskie,Warmińsko - mazurskie,Poland,B2B,13.00,68000.00,2025-10-20,t
+92,Kremer-Sobkiewicz Sp.j.,7584477451,pan Juliusz Maślach,barloglukasz@example.net,733 949 626,Kołobrzeg,Świętokrzyskie,Poland,B2B,7.00,32000.00,2017-04-07,f
+89,CONFLICT,4392822525,Jerzy Lepak,fryderyk63@example.net,603 783 944,Radomsko,Kujawsko - pomorskie,Poland,B2C,0.00,20000.00,2021-03-07,0
